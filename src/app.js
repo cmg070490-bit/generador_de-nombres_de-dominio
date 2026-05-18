@@ -1,14 +1,20 @@
 import "bootstrap";
 import "./style.css";
 
-  let pronoun = ['the', 'our'];
-  let adj = ['great', 'big'];
-  let noun = ['jogger', 'racoon', 'cancun'];
+// DATA
+const pronouns = ['the', 'our'];
+const adjectives = ['great', 'big'];
+const nouns = ['jogger', 'racoon', 'cancun'];
 
+// GENERATOR
+const generateDomains = () => {
+  for (let i = 0; i < pronouns.length; i++) {
+    for (let j = 0; j < adjectives.length; j++) {
+      for (let k = 0; k < nouns.length; k++) {
+        console.log(`${pronouns[i]}${adjectives[j]}${nouns[k]}.com`);
+      };
+    };
+  };
+};
 
-for (let i = 0; i < pronoun.length; i++){
-  for (let j = 0; j < adj.length; j++){
-    for (let k = 0; k < noun.length; k++){
-      console.log(`${pronoun[i]}${adj[j]}${noun[k]}.com`);
-    }}}
-
+generateDomains () ;
